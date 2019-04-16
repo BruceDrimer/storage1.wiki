@@ -1,1 +1,4 @@
-Welcome to the storage1 wiki!
+# 1，首先确保安装的Linux没有问题
+# 2，安装Oracle前的准备
+     设定静态ip（这个不详细说明了）
+     
